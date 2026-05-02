@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+
+# Environment
+.env
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Databricks
+.databricks/
+
+# VS Code
+.vscode/
